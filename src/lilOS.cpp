@@ -307,6 +307,7 @@ const char* lilOS::getStdIconPath(stdIcons theIcon) {
 			case paste32 	: strcpy(nameBuff,"paste32.bmp"); 	break;	//
 			case pref22 	: strcpy(nameBuff,"pref22.bmp");		break;	//
 			case pref32 	: strcpy(nameBuff,"pref32.bmp"); 	break;	//
+			case reset32 	: strcpy(nameBuff,"reset32.bmp"); 	break;	//
 			case SDCard16 	: strcpy(nameBuff,"SD16.bmp"); 		break;	//
 			case search22	: strcpy(nameBuff,"search22.bmp"); 	break;	//
 			case search32	: strcpy(nameBuff,"search32.bmp"); 	break;	//
