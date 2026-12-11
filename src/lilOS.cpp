@@ -328,7 +328,8 @@ const char* lilOS::getStdIconPath(stdIcons theIcon) {
 			heapStr(&pathBuff,ourPath.getPath()); 								// Save it off.
 		}																					//
 	} else {
-		Serial.println("getStdIconPath() failed ourPath.setPath(stdIconPath)");
+		Serial.print("getStdIconPath() failed for : ");
+		Serial.println(stdIconPath);
 	}																						//
 	return pathBuff;																	//
 }
